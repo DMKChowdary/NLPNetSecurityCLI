@@ -1,8 +1,8 @@
 from setuptools import setup, find_packages
-from netrasuite.__version__ import __version__
+from NLPNetSecurityCLI.__version__ import __version__
 
 setup(
-    name='netrasuite',
+    name='NLPNetSecurityCLI',
     version=__version__,
     packages=find_packages(),
     install_requires=[
@@ -11,7 +11,7 @@ setup(
     ],
     entry_points={
         'console_scripts': [
-            'netrasuite=netrasuite.main:main',
+            'NLPNetSecurityCLI=NLPNetSecurityCLI.main:main',
         ],
     },
     author='Your Name',

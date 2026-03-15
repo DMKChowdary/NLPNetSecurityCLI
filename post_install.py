@@ -57,7 +57,7 @@ def pull_model_if_needed(model="mistral"):
 
 
 def main():
-    console.print("[bold cyan]🔧 NetraSuite Environment Setup[/bold cyan]")
+    console.print("[bold cyan]🔧 NLPNetSecurityCLI Environment Setup[/bold cyan]")
 
     # Replaced toolchain
     install_tool("nmap", "sudo apt install -y nmap")
@@ -82,7 +82,7 @@ def main():
     start_ollama_server()
     pull_model_if_needed("mistral")
 
-    console.print("[bold green]✅ All done! NetraSuite is ready to go.[/bold green]")
+    console.print("[bold green]✅ All done! NLPNetSecurityCLI is ready to go.[/bold green]")
 
 
 if __name__ == "__main__":

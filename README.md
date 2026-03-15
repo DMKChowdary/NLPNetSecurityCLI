@@ -1,9 +1,9 @@
-#  NetraSuite  
+#  NLPNETSecurityCLI  
 **LLM-Powered Network Security Assistant Tool**
 
 <img width="628" alt="banner" src="https://github.com/user-attachments/assets/782251bb-8caa-440a-8235-60b68e781d01" />
 
-NetraSuite is a terminal-based AI assistant that converts natural language prompts into real network reconnaissance commands using tools like `nmap`, `whois`, and `dig`. It uses a local LLM served via [Ollama](https://ollama.com), and provides clean, interpretable command execution — all through a conversational terminal interface.
+NLPNETSecurityCLI is a terminal-based AI assistant that converts natural language prompts into real network reconnaissance commands using tools like `nmap`, `whois`, and `dig`. It uses a local LLM served via [Ollama](https://ollama.com), and provides clean, interpretable command execution — all through a conversational terminal interface.
 
 ---
 
@@ -56,16 +56,16 @@ This will:
 
 ## 🚀 Usage
 
-Start NetraSuite:
+Start NLPNETSecurityCLI:
 
 ```bash
-python3 -m netrasuite
+python3 -m NLPNETSecurityCLI
 ```
 
 You’ll see the banner and a prompt:
 
 ```
-netrasuite >
+NLPNETSecurityCLI >
 ```
 
 Now, simply type what you want it to do 👇
