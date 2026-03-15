@@ -1,7 +1,6 @@
 #  NLPNETSecurityCLI  
 **LLM-Powered Network Security Assistant Tool**
 
-<img width="628" alt="banner" src="https://github.com/user-attachments/assets/782251bb-8caa-440a-8235-60b68e781d01" />
 
 NLPNETSecurityCLI is a terminal-based AI assistant that converts natural language prompts into real network reconnaissance commands using tools like `nmap`, `whois`, and `dig`. It uses a local LLM served via [Ollama](https://ollama.com), and provides clean, interpretable command execution — all through a conversational terminal interface.
 
